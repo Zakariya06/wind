@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .card_wand-area {
+            position: absolute;
+            top: 0%;
+            bottom: 0%;
+            left: 0%;
+            right: 0%;
+            transform: translate(50%, 50%);
+        }
+
+        .wand {
+            z-index: 2;
+            width: 3rem;
+            height: 100%;
+            border-radius: 1rem 1rem 0 0;
+            flex-direction: column;
+            display: flex;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .wand_tip {
+            height: 26%;
+            background-image: linear-gradient(to right, #cfdcf1, #fff 40%, #cfdcf1);
+        }
+
+        .wand_shaft {
+            width: 100%;
+            background-image: linear-gradient(to right, #000, #313131 40%, #141414);
+            flex: 1;
+        }
+        .wand_blur {
+    width: 120%;
+    height: 200%;
+    filter: blur(9px);
+    background-color: #1d1c20;
+    flex: 1;
+    margin-left: 1.5rem;
+    position: absolute;
+    top: auto;
+    bottom: 0%;
+    left: 0%;
+    right: auto;
+}
+    </style>
+</head>
+
+<body>
+    <div  class="card_wand-area" >
+        <div class="wand">
+            <div class="wand_tip"></div>
+            <div class="wand_shaft"></div>
+        </div>
+        <div class="wand_blur"></div>
+    </div>
+</body>
+
+</html>
